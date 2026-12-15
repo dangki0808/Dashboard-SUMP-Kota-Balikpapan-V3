@@ -1,0 +1,448 @@
+{
+ "versi": 1,
+ "keterangan": "DATA SIMULASI untuk uji coba. Bukan masukan pengguna sungguhan.",
+ "masukan": [
+  {
+   "id": "UB-261210-SM01",
+   "dibuat": "2026-12-10T00:10:00.000Z",
+   "klaster": "masyarakat",
+   "subklaster": "Pengguna angkutan umum",
+   "organisasi": "",
+   "kecamatan": "Balikpapan Utara",
+   "gender": "P",
+   "kpi": [
+    1,
+    3,
+    6
+   ],
+   "kata_kunci": [
+    "bacitra",
+    "pengumpan",
+    "headway",
+    "peneduh halte"
+   ],
+   "deskripsi": "Saya ibu rumah tangga di Batu Ampar dan setiap hari naik Bacitra ke pusat kota. Menunggu bus bisa lebih dari 20 menit dan dari rumah ke halte harus naik ojek karena tidak ada angkot pengumpan yang jelas jadwalnya. Balikpapan impian saya: bus datang tiap 10 menit, ada angkot pengumpan dari permukiman ke halte, dan halte punya peneduh.",
+   "referensi": "",
+   "nama": "Peserta simulasi 1",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditindaklanjuti",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-11T02:17:00.000Z",
+     "teks": "Terima kasih. Masukan Ibu sejalan dengan langkah M1.2 (perluasan Bacitra trunk–feeder dengan headway di bawah 15 menit) dan M1.1 (angkot menjadi pengumpan berkontrak). Untuk peneduh, halte Batu Ampar kami usulkan masuk lokasi M3.3 (pohon peneduh jenis asli).",
+     "status": "ditindaklanjuti"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan permukiman Batu Ampar sebagai lokasi rute pengumpan prioritas pada M1.1 dan halte Batu Ampar pada M3.3; KPI 1 dan 6 dipantau per koridor utara.",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-11T02:17:00.000Z",
+     "ubah": "status baru→ditindaklanjuti; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261210-SM02",
+   "dibuat": "2026-12-10T06:10:00.000Z",
+   "klaster": "masyarakat",
+   "subklaster": "Pengemudi angkot atau ojek",
+   "organisasi": "",
+   "kecamatan": "Balikpapan Selatan",
+   "gender": "L",
+   "kpi": [
+    2,
+    1
+   ],
+   "kata_kunci": [
+    "angkot",
+    "kontrak layanan",
+    "pendapatan sopir"
+   ],
+   "deskripsi": "Saya sopir angkot trayek 3 sejak 2009. Penumpang terus turun dan kami khawatir angkot dihapus kalau Bacitra diperluas. Kami siap ikut sistem kontrak asal pendapatan pasti, ada pelatihan, dan sopir lama diprioritaskan.",
+   "referensi": "",
+   "nama": "Peserta simulasi 2",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditanggapi",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-12T01:24:00.000Z",
+     "teks": "Terima kasih, Pak. SUMP tidak menghapus angkot. Langkah M1.1 menjadikan 7 trayek angkot sebagai pengumpan berkontrak, dan M9.5 melibatkan operator serta sopir sejak tahap desain. Target KPI 2.b: paling sedikit 50% operator lokal atau koperasi berkontrak pada 2030.",
+     "status": "ditanggapi"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tegaskan pada M1.1 skema transisi kerja sopir (prioritas sopir lama, pelatihan, jaminan pendapatan minimum) dan masukkan paguyuban sopir sebagai pemangku kepentingan M9.5.",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-12T01:24:00.000Z",
+     "ubah": "status baru→ditanggapi; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261211-SM03",
+   "dibuat": "2026-12-11T01:17:00.000Z",
+   "klaster": "gedsi",
+   "subklaster": "Penyandang disabilitas",
+   "organisasi": "Komunitas difabel Balikpapan",
+   "kecamatan": "Balikpapan Tengah",
+   "gender": "P",
+   "kpi": [
+    12,
+    8
+   ],
+   "kata_kunci": [
+    "kursi roda",
+    "halte ramah difabel",
+    "trotoar rusak",
+    "guiding block"
+   ],
+   "deskripsi": "Saya pengguna kursi roda. Hampir semua halte di Jalan Sudirman dan MT Haryono tidak punya ram, dan trotoar menuju halte banyak yang rusak atau terhalang tiang dan pedagang. Kota impian saya: saya bisa ke kantor, pasar, dan rumah sakit sendiri tanpa harus digendong.",
+   "referensi": "Audit aksesibilitas komunitas, November 2026",
+   "nama": "Peserta simulasi 3",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditindaklanjuti",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-12T07:24:00.000Z",
+     "teks": "Terima kasih. Data SUMP mencatat baru 4 dari 74 halte yang dapat diakses kursi roda. Masukan Ibu kami tindak lanjuti melalui M1.4 (standar pelayanan dan halte ramah difabel), M4.4 (cek akses bersama organisasi disabilitas), dan M3.1 (trotoar menerus 500 m ke simpul). Kami mengundang komunitas Ibu menjadi tim cek akses.",
+     "status": "ditindaklanjuti"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan halte Sudirman dan MT Haryono sebagai lokasi awal M1.4 dan M4.4; jadikan komunitas difabel anggota tetap uji akses sebelum serah terima halte (KPI 12).",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-12T07:24:00.000Z",
+     "ubah": "status baru→ditindaklanjuti; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261211-SM04",
+   "dibuat": "2026-12-11T08:17:00.000Z",
+   "klaster": "gedsi",
+   "subklaster": "Lansia",
+   "organisasi": "",
+   "kecamatan": "Balikpapan Timur",
+   "gender": "L",
+   "kpi": [
+    12,
+    4
+   ],
+   "kata_kunci": [
+    "lansia",
+    "penyeberangan",
+    "lampu halte",
+    "tarif lansia"
+   ],
+   "deskripsi": "Saya pensiunan, usia 67 tahun, tinggal di Manggar. Menyeberang Jalan Mulawarman sangat berbahaya karena kendaraan cepat dan tidak ada zebra cross yang dihormati. Halte gelap pada malam hari. Saya berharap ada penyeberangan aman, lampu halte, dan tarif murah untuk lansia.",
+   "referensi": "",
+   "nama": "Peserta simulasi 4",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditanggapi",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-13T02:31:00.000Z",
+     "teks": "Terima kasih, Pak. Mulawarman Km 10–11 sudah tercatat sebagai titik rawan kecelakaan (M4.1). Usulan Bapak kami masukkan ke M3.2 (penyeberangan aman), M4.3 (lampu dan CCTV halte), dan M1.3 (tarif tersasar untuk lansia, pelajar, dan difabel).",
+     "status": "ditanggapi"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan segmen Mulawarman di Manggar ke lokasi M3.2 dan M4.3; tambahkan subindikator keselamatan pejalan kaki lansia pada KPI 4.",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-13T02:31:00.000Z",
+     "ubah": "status baru→ditanggapi; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261212-SM05",
+   "dibuat": "2026-12-11T23:24:00.000Z",
+   "klaster": "umkm",
+   "subklaster": "Pedagang atau PKL",
+   "organisasi": "Paguyuban pedagang Pasar Pandansari",
+   "kecamatan": "Balikpapan Barat",
+   "gender": "P",
+   "kpi": [
+    10,
+    5,
+    2
+   ],
+   "kata_kunci": [
+    "bongkar muat",
+    "micro-hub",
+    "pasar pandansari",
+    "ruang usaha"
+   ],
+   "deskripsi": "Saya pedagang sayur di Pasar Pandansari. Truk bongkar muat jam 6–8 pagi membuat jalan macet dan pembeli enggan datang. Kami butuh jadwal bongkar muat yang jelas, gudang bersama dekat pasar, dan tempat jualan yang rapi dekat halte supaya pembeli dari bus bisa mampir.",
+   "referensi": "",
+   "nama": "Peserta simulasi 5",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditindaklanjuti",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-13T06:31:00.000Z",
+     "teks": "Terima kasih, Ibu. Pasar Pandansari sudah menjadi lokasi micro-hub dalam M7.3. Jadwal bongkar muat daring dan area tunggu truk diatur dalam M7.4, dan ruang usaha di simpul angkutan umum diatur dalam M2.3. Paguyuban akan kami undang ke uji coba jadwal bongkar muat.",
+     "status": "ditindaklanjuti"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan uji coba jadwal bongkar muat di Pasar Pandansari sebagai kandidat quick win pada M7.4; tambahkan indikator jumlah UMKM yang berjualan di simpul transit pada KPI 10.",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-13T06:31:00.000Z",
+     "ubah": "status baru→ditindaklanjuti; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261212-SM06",
+   "dibuat": "2026-12-12T04:24:00.000Z",
+   "klaster": "umkm",
+   "subklaster": "Jasa pengiriman atau kurir",
+   "organisasi": "",
+   "kecamatan": "Balikpapan Kota",
+   "gender": "L",
+   "kpi": [
+    5,
+    10,
+    13
+   ],
+   "kata_kunci": [
+    "kurir",
+    "parkir",
+    "zona muat",
+    "motor listrik"
+   ],
+   "deskripsi": "Saya kurir dan ojek daring di Klandasan. Tidak ada tempat berhenti untuk antar barang sehingga kami parkir di bahu jalan dan sering ditegur. Kalau parkir berbayar zonal diterapkan, mohon sediakan zona muat singkat untuk kurir. Kami juga tertarik motor listrik kalau ada bantuan kredit dan stasiun tukar baterai.",
+   "referensi": "",
+   "nama": "Peserta simulasi 6",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditanggapi",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T01:38:00.000Z",
+     "teks": "Terima kasih. Penerapan tarif parkir zonal di pusat kota (M5.1) akan disertai zona muat singkat untuk kurir. Insentif sepeda motor listrik untuk ojek daring ada di M5.2, dan kemitraan UMKM antar barang di M7.5.",
+     "status": "ditanggapi"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan ketentuan zona muat singkat 10–15 menit pada desain M5.1 dan pemetaan lokasi stasiun tukar baterai pada M5.2 (KPI 5 dan 13).",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T01:38:00.000Z",
+     "ubah": "status baru→ditanggapi; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261212-SM07",
+   "dibuat": "2026-12-12T11:24:00.000Z",
+   "klaster": "akademisi",
+   "subklaster": "Dosen atau peneliti",
+   "organisasi": "Perguruan tinggi di Balikpapan",
+   "kecamatan": "Seluruh kota",
+   "gender": "L",
+   "kpi": [
+    13,
+    7,
+    15
+   ],
+   "kata_kunci": [
+    "data terbuka",
+    "kalibrasi model",
+    "pengukuran kebisingan"
+   ],
+   "deskripsi": "Saya dosen teknik sipil. Baseline kebisingan masih berupa estimasi model, padahal KPI 13 memakai LSM tepi jalan. Kampus siap membantu pengukuran lapangan dan pencacahan lalu lintas untuk kalibrasi model. Kami berharap data mentah SUMP dibuka agar mahasiswa dapat menelitinya.",
+   "referensi": "Pedoman pengukuran kebisingan Kepmen LH 48/1996",
+   "nama": "Peserta simulasi 7",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditanggapi",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T03:38:00.000Z",
+     "teks": "Terima kasih. Keterbatasan baseline kebisingan sudah tercatat. Kerja sama pengukuran di 25 titik pencacahan akan dibahas bersama DLH dan Dishub. Data capaian SUMP akan dibuka melalui observatorium SUMP (M8.3). Kalibrasi model ditargetkan selesai Januari 2027.",
+     "status": "ditanggapi"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan rencana pengukuran kebisingan lapangan bersama perguruan tinggi pada metode KPI 13 dan nota kesepahaman data dengan kampus pada M8.3 dan M9.3.",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T03:38:00.000Z",
+     "ubah": "status baru→ditanggapi; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261213-SM08",
+   "dibuat": "2026-12-13T02:31:00.000Z",
+   "klaster": "akademisi",
+   "subklaster": "Lembaga kajian",
+   "organisasi": "Lembaga kajian lingkungan",
+   "kecamatan": "Balikpapan Utara",
+   "gender": "P",
+   "kpi": [
+    14,
+    11
+   ],
+   "kata_kunci": [
+    "bekantan",
+    "hutan lindung",
+    "koridor satwa",
+    "green lane"
+   ],
+   "deskripsi": "Rencana jalan baru di sekitar Karang Joang berisiko memotong habitat bekantan dan hutan lindung Sungai Wain. Kami mengusulkan perlintasan satwa, pembatasan jalan baru di kawasan NKT, dan peneduh dari jenis pohon asli di koridor kota.",
+   "referensi": "Kajian kawasan bernilai konservasi tinggi Balikpapan",
+   "nama": "Peserta simulasi 8",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditindaklanjuti",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T07:38:00.000Z",
+     "teks": "Terima kasih. SK-2 menurunkan trase di kawasan NKT dari 58,8 km menjadi 34,3 km. Usulan Ibu sejalan dengan M6.1 (penyaringan rute dari hutan lindung dan habitat bekantan), M6.4 (perlintasan satwa di celah K2 Karang Joang), dan M3.3 (pohon peneduh jenis asli).",
+     "status": "ditindaklanjuti"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: masukkan daftar jenis pohon asli dari lembaga kajian sebagai lampiran M3.3 dan jadikan lembaga kajian penelaah gerbang ekologis M6.1 (KPI 14).",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T07:38:00.000Z",
+     "ubah": "status baru→ditindaklanjuti; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261213-SM09",
+   "dibuat": "2026-12-13T05:31:00.000Z",
+   "klaster": "pemda",
+   "subklaster": "Dinas Perhubungan",
+   "organisasi": "Dinas Perhubungan",
+   "kecamatan": "Seluruh kota",
+   "gender": "L",
+   "kpi": [
+    16,
+    15,
+    7
+   ],
+   "kata_kunci": [
+    "BLUD",
+    "biaya operasional",
+    "ATCS"
+   ],
+   "deskripsi": "Biaya operasional Bacitra pada 2026 masih 100% dari APBN melalui skema BTS. Kami perlu kepastian bentuk pengelola angkutan, apakah UPT atau BLUD, serta skema pembiayaan sebelum dukungan pusat berkurang. ATCS di Sudirman dan MT Haryono juga perlu diselaraskan dengan prioritas bus.",
+   "referensi": "",
+   "nama": "Peserta simulasi 9",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditindaklanjuti",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T08:38:00.000Z",
+     "teks": "Terima kasih. Pembentukan unit pengelola angkutan (UPT atau BLUD) diatur dalam M9.6, dan perhitungan ruang fiskal dalam M9.4 bersama Bappeda dan BPKAD. ATCS dengan prioritas bus di Sudirman dan MT Haryono masuk M8.1. Kami usulkan rapat pokja pembiayaan sebelum APBD 2027 difinalkan.",
+     "status": "ditindaklanjuti"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan peta jalan alih biaya operasional Bacitra dari APBN ke APBD per tahun pada M9.4 dan target pembentukan UPT/BLUD paling lambat 2028 pada M9.6 (KPI 16).",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-14T08:38:00.000Z",
+     "ubah": "status baru→ditindaklanjuti; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  },
+  {
+   "id": "UB-261214-SM10",
+   "dibuat": "2026-12-14T00:38:00.000Z",
+   "klaster": "pemda",
+   "subklaster": "Kecamatan atau kelurahan",
+   "organisasi": "Kantor kecamatan",
+   "kecamatan": "Balikpapan Timur",
+   "gender": "P",
+   "kpi": [
+    7,
+    3,
+    15
+   ],
+   "kata_kunci": [
+    "banjir",
+    "halte rawan banjir",
+    "musrenbang"
+   ],
+   "deskripsi": "Saat hujan deras beberapa halte di wilayah kami tergenang dan warga Teritip kesulitan menjangkau angkutan umum. Kami berharap usulan musrenbang kelurahan tentang trotoar dan drainase dapat terhubung dengan program SUMP agar tidak berjalan sendiri-sendiri.",
+   "referensi": "",
+   "nama": "Peserta simulasi 10",
+   "kontak": "",
+   "boleh_tampil": true,
+   "setuju": true,
+   "status": "ditanggapi",
+   "tampil": true,
+   "simulasi": true,
+   "tanggapan": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-15T01:45:00.000Z",
+     "teks": "Terima kasih. SUMP mencatat 14 halte di kawasan rawan banjir. Masukan ini kami hubungkan dengan M6.2 (informasi banjir dan jalur evakuasi) dan M6.5 (drainase dan ruang hijau koridor). Usulan musrenbang akan dipadukan melalui sekretariat dan pokja SUMP (M9.2).",
+     "status": "ditanggapi"
+    }
+   ],
+   "tindak_lanjut": "Perbaikan SUMP: tambahkan mekanisme penyelarasan usulan musrenbang kelurahan dengan 50 langkah pada M9.2 dan perluasan layanan pengumpan ke Teritip pada M1.2 (KPI 3 dan 7).",
+   "riwayat": [
+    {
+     "oleh": "Tim SUMP (simulasi)",
+     "waktu": "2026-12-15T01:45:00.000Z",
+     "ubah": "status baru→ditanggapi; tampil tidak→ya; tanggapan ditambahkan"
+    }
+   ]
+  }
+ ]
+}

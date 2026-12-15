@@ -1,0 +1,24 @@
+# Konfigurasi Cloudflare Worker: API Umpan Balik Pengguna DASHBOARD SUMP Kota Balikpapan
+name = "sump-umpan-balik"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+GITHUB_REPO = "AKUN/sump-umpan-balik-data"      # ganti: repositori data (privat)
+GITHUB_BRANCH = "main"
+DATA_PATH = "data/umpan-balik.json"
+ALLOWED_ORIGIN = "https://AKUN.github.io"         # ganti: asal DASHBOARD (tanpa garis miring di akhir)
+MODERASI = "1"                                    # 1 = tampil publik setelah disetujui admin
+
+# Secret diisi lewat perintah (tidak ditulis di file ini):
+#   npx wrangler secret put GITHUB_TOKEN
+#   npx wrangler secret put ADMIN_KEYS
+
+# Opsional: hitungan kunjungan dan pembatas laju kiriman
+# [[kv_namespaces]]
+# binding = "TRAFFIC"
+# id = "ISI_ID_KV_NAMESPACE"
+
+# Opsional: rekap kunjungan harian ke data/kunjungan.json (00.00 WITA = 16.00 UTC)
+# [triggers]
+# crons = ["0 16 * * *"]
